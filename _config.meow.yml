@@ -1,0 +1,14 @@
+# Overrides merged over themes/meow/_config.yml. The theme directory is
+# gitignored and cloned fresh in CI, so site-specific theme settings live here.
+
+menu:
+  # The theme passes menu keys through its own translations; "Sobre mi" has no
+  # entry there, so the Catalan label is rendered as-is.
+  "Sobre mi": /sobre-mi/ || uc-about
+
+sidebar:
+  info:
+    link: /sobre-mi/
+
+footer:
+  author_link: /sobre-mi/
